@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsible Consumption and Production</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>EcoLive</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#segregation">Waste Guide</a></li>
+                <li><a href="#locations">Recycling</a></li>
+                <li><a href="#habits">Habits</a></li>
+                <li><a href="#action">Take Action</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Responsible Consumption and Production</h1>
+            <p class="tagline">Together We Can Make Earth A Better Place To Live</p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <i class="fas fa-recycle"></i>
+                    <h3>70%</h3>
+                    <p>Waste Can Be Recycled</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-tree"></i>
+                    <h3>1 Tree</h3>
+                    <p>Saved Per 17 Recycled Papers</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-water"></i>
+                    <h3>50%</h3>
+                    <p>Water Saved By Recycling</p>
+                </div>
+            </div>
+            <a href="#about" class="cta-button">Learn More</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Problem We Face</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="problem-card">
+                    <div class="icon-box red">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>Poor Waste Management</h3>
+                    <p>Millions of tons of waste end up in landfills and oceans each year due to lack of awareness about proper disposal methods and waste segregation practices.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box orange">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Excessive Resource Consumption</h3>
+                    <p>Overconsumption of natural resources depletes our planet's finite resources, creating unsustainable living conditions for future generations.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box yellow">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Lack of Awareness</h3>
+                    <p>Many people are unaware of simple sustainable practices that can significantly reduce environmental impact and promote responsible consumption.</p>
+                </div>
+            </div>
+            <div class="about-solution">
+                <h3>Our Solution</h3>
+                <p>We provide comprehensive education on waste segregation, recycling locations, and sustainable habits to empower individuals to make environmentally responsible choices every day.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="segregation" class="waste-segregation">
+        <div class="container">
+            <div class="section-header">
+                <h2>Waste Segregation Guide</h2>
+                <div class="underline"></div>
+                <p class="subtitle">Learn how to properly sort your waste for effective recycling</p>
+            </div>
+            <div class="segregation-grid">
+                <div class="waste-category green-waste">
+                    <div class="waste-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Organic Waste</h3>
+                    <div class="waste-examples">
+                        <p><i class="fas fa-check"></i> Food scraps</p>
+                        <p><i class="fas fa-check"></i> Fruit & vegetable peels</p>
+                        <p><i class="fas fa-check"></i> Garden waste</p>
+                        <p><i class="fas fa-check"></i> Coffee grounds</p>
+                        <p><i class="fas fa-check"></i> Tea bags</p>
+                    </div>
+                    <div class="waste-action">
+                        <i class="fas fa-seedling"></i>
+                        <span>Compost for fertilizer</span>
+                    </div>
+                </div>
+
+                <div class="waste-category blue-waste">
+                    <div class="waste-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Recyclable Waste</h3>
+                    <div class="waste-examples">
+                        <p><i class="fas fa-check"></i> Paper & cardboard</p>
+                        <p><i class="fas fa-check"></i> Plastic bottles</p>
+                        <p><i class="fas fa-check"></i> Glass containers</p>
+                        <p><i class="fas fa-check"></i> Metal cans</p>
+                        <p><i class="fas fa-check"></i> Clean packaging</p>
+                    </div>
+                    <div class="waste-action">
+                        <i class="fas fa-redo"></i>
+                        <span>Send to recycling center</span>
+                    </div>
+                </div>
+
+                <div class="waste-category red-waste">
+                    <div class="waste-icon">
+                        <i class="fas fa-skull-crossbones"></i>
+                    </div>
+                    <h3>Hazardous Waste</h3>
+                    <div class="waste-examples">
+                        <p><i class="fas fa-check"></i> Batteries</p>
+                        <p><i class="fas fa-check"></i> Electronics</p>
+                        <p><i class="fas fa-check"></i> Chemicals</p>
+                        <p><i class="fas fa-check"></i> Paint & solvents</p>
+                        <p><i class="fas fa-check"></i> Medical waste</p>
+                    </div>
+                    <div class="waste-action">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Special disposal required</span>
+                    </div>
+                </div>
+
+                <div class="waste-category grey-waste">
+                    <div class="waste-icon">
+                        <i class="fas fa-dumpster"></i>
+                    </div>
+                    <h3>Non-Recyclable Waste</h3>
+                    <div class="waste-examples">
+                        <p><i class="fas fa-check"></i> Styrofoam</p>
+                        <p><i class="fas fa-check"></i> Contaminated items</p>
+                        <p><i class="fas fa-check"></i> Broken ceramics</p>
+                        <p><i class="fas fa-check"></i> Plastic bags</p>
+                        <p><i class="fas fa-check"></i> Dirty diapers</p>
+                    </div>
+                    <div class="waste-action">
+                        <i class="fas fa-trash"></i>
+                        <span>Landfill disposal</span>
+                    </div>
+                </div>
+            </div>
+            <div class="segregation-tips">
+                <h3><i class="fas fa-lightbulb"></i> Quick Tips</h3>
+                <ul>
+                    <li>Clean and dry recyclables before disposal</li>
+                    <li>Remove labels and caps from bottles</li>
+                    <li>Flatten cardboard boxes to save space</li>
+                    <li>Never mix different waste categories</li>
+                    <li>When in doubt, check with local recycling guidelines</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="locations" class="recycling-locations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recycling Locations Near You</h2>
+                <div class="underline"></div>
+                <p class="subtitle">Find the nearest recycling centers and drop-off points</p>
+            </div>
+            <div class="location-cards">
+                <div class="location-card">
+                    <div class="location-header">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Community Recycling Center</h3>
+                    </div>
+                    <div class="location-details">
+                        <p><i class="fas fa-clock"></i> <strong>Hours:</strong> Mon-Sat, 8AM-6PM</p>
+                        <p><i class="fas fa-phone"></i> <strong>Contact:</strong> (555) 123-4567</p>
+                        <p><i class="fas fa-box"></i> <strong>Accepts:</strong> Paper, Plastic, Glass, Metal</p>
+                    </div>
+                    <a href="#action" class="location-button">Get Directions</a>
+                </div>
+
+                <div class="location-card">
+                    <div class="location-header">
+                        <i class="fas fa-building"></i>
+                        <h3>City Waste Management</h3>
+                    </div>
+                    <div class="location-details">
+                        <p><i class="fas fa-clock"></i> <strong>Hours:</strong> Mon-Fri, 7AM-5PM</p>
+                        <p><i class="fas fa-phone"></i> <strong>Contact:</strong> (555) 234-5678</p>
+                        <p><i class="fas fa-box"></i> <strong>Accepts:</strong> All recyclables, E-waste</p>
+                    </div>
+                    <a href="#action" class="location-button">Get Directions</a>
+                </div>
+
+                <div class="location-card">
+                    <div class="location-header">
+                        <i class="fas fa-laptop"></i>
+                        <h3>E-Waste Collection Point</h3>
+                    </div>
+                    <div class="location-details">
+                        <p><i class="fas fa-clock"></i> <strong>Hours:</strong> Tue-Sun, 9AM-7PM</p>
+                        <p><i class="fas fa-phone"></i> <strong>Contact:</strong> (555) 345-6789</p>
+                        <p><i class="fas fa-box"></i> <strong>Accepts:</strong> Electronics, Batteries</p>
+                    </div>
+                    <a href="#action" class="location-button">Get Directions</a>
+                </div>
+
+                <div class="location-card">
+                    <div class="location-header">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Organic Composting Center</h3>
+                    </div>
+                    <div class="location-details">
+                        <p><i class="fas fa-clock"></i> <strong>Hours:</strong> Daily, 6AM-8PM</p>
+                        <p><i class="fas fa-phone"></i> <strong>Contact:</strong> (555) 456-7890</p>
+                        <p><i class="fas fa-box"></i> <strong>Accepts:</strong> Food waste, Garden waste</p>
+                    </div>
+                    <a href="#action" class="location-button">Get Directions</a>
+                </div>
+            </div>
+            <div class="location-info">
+                <div class="info-box">
+                    <i class="fas fa-info-circle"></i>
+                    <p>Check with your local municipality for additional recycling programs and curbside pickup services available in your area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="habits" class="sustainable-habits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sustainable Habits for Daily Life</h2>
+                <div class="underline"></div>
+                <p class="subtitle">Small changes, big impact - Start your journey today</p>
+            </div>
+            <div class="habits-grid">
+                <div class="habit-card">
+                    <input type="checkbox" id="habit1" class="habit-checkbox">
+                    <label for="habit1" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <h3>Use Reusable Bags</h3>
+                        <p>Replace plastic bags with reusable cloth or jute bags for shopping. This simple habit can save hundreds of plastic bags annually.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Reduces 500+ plastic bags/year</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit2" class="habit-checkbox">
+                    <label for="habit2" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3>Carry Water Bottle</h3>
+                        <p>Use a reusable water bottle instead of buying disposable plastic bottles. Stay hydrated while protecting the environment.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Saves 150+ plastic bottles/year</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit3" class="habit-checkbox">
+                    <label for="habit3" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <h3>Unplug Devices</h3>
+                        <p>Unplug electronic devices when not in use to reduce phantom energy consumption and lower your electricity bills.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Saves 10% energy consumption</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit4" class="habit-checkbox">
+                    <label for="habit4" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Reduce Food Waste</h3>
+                        <p>Plan meals, store food properly, and compost scraps. Reducing food waste helps the environment and saves money.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Reduces 30% household waste</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit5" class="habit-checkbox">
+                    <label for="habit5" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-bicycle"></i>
+                        </div>
+                        <h3>Choose Eco Transport</h3>
+                        <p>Walk, bike, or use public transportation for short distances. Reduce carbon emissions and improve your health.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Reduces 1 ton CO2/year</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit6" class="habit-checkbox">
+                    <label for="habit6" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Use LED Bulbs</h3>
+                        <p>Replace traditional bulbs with energy-efficient LED lights. They last longer and consume significantly less energy.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: 75% less energy per bulb</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit7" class="habit-checkbox">
+                    <label for="habit7" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3>Buy Local Products</h3>
+                        <p>Support local farmers and businesses. Locally sourced products reduce transportation emissions and support your community.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Reduces carbon footprint 20%</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit8" class="habit-checkbox">
+                    <label for="habit8" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                        <h3>Choose Eco Cleaners</h3>
+                        <p>Use natural cleaning products or make your own. Reduce harmful chemicals in your home and waterways.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Healthier home & environment</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="habit-card">
+                    <input type="checkbox" id="habit9" class="habit-checkbox">
+                    <label for="habit9" class="habit-label">
+                        <div class="habit-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3>Buy Secondhand</h3>
+                        <p>Purchase pre-owned clothing and items. Reduce textile waste and give products a second life while saving money.</p>
+                        <div class="habit-impact">
+                            <i class="fas fa-heart"></i>
+                            <span>Impact: Extends product lifespan</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+            <div class="habits-challenge">
+                <h3><i class="fas fa-trophy"></i> 30-Day Challenge</h3>
+                <p>Check off each habit as you adopt it into your daily routine. Try to complete all 9 habits within 30 days and make sustainable living your new normal!</p>
+                <div class="progress-tracker">
+                    <p>Track your progress by checking the boxes above</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="action" class="call-to-action">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Make a Difference?</h2>
+                <p>Join thousands of people committed to responsible consumption and sustainable living</p>
+                <div class="cta-buttons">
+                    <a href="#segregation" class="btn-primary">Start Learning</a>
+                    <a href="#habits" class="btn-secondary">Take the Challenge</a>
+                </div>
+            </div>
+            <div class="cta-stats">
+                <div class="stat-item">
+                    <h3>10,000+</h3>
+                    <p>Active Members</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5 Million</h3>
+                    <p>Kg Waste Recycled</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Cities Covered</p>
+                </div>
+            </div>
+            <div class="newsletter">
+                <h3>Stay Updated</h3>
+                <p>Get weekly tips on sustainable living</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-leaf"></i> EcoLive</h3>
+                    <p>Empowering individuals to make sustainable choices for a better tomorrow. Together we can create lasting change.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Problem</a></li>
+                        <li><a href="#segregation">Waste Guide</a></li>
+                        <li><a href="#locations">Find Locations</a></li>
+                        <li><a href="#habits">Sustainable Habits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#action">Get Started</a></li>
+                        <li><a href="#action">Community</a></li>
+                        <li><a href="#action">Blog</a></li>
+                        <li><a href="#action">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@ecolive.org</li>
+                        <li><i class="fas fa-phone"></i> (555) 000-0000</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Green Street, Eco City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EcoLive - Responsible Consumption and Production. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> for Planet Earth</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
